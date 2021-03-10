@@ -1,0 +1,1 @@
+This explains what the account widget does
